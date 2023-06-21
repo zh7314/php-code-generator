@@ -2,149 +2,43 @@
 branches: {
   }
 fileChange:
+  /README.md:
+    newFile: !uuid '7afbfe75d40cd8d36a1f0959f64c6a4ad245d4fa'
+    oldFile: !uuid 'b8cbfab2484475579377adb20844cdc64e4bf659'
   /src:
-    newFile: !uuid '93a8acd9fd10f2ac8606a77281403dc6128903e6'
-    oldFile: !uuid '710e30accdc4cccacf4fb4e4b1ffd75763b83ede'
+    newFile: !uuid 'ba66db45cbeff1d5f2dbfd42a5e1763340fbb2e2'
+    oldFile: !uuid '93a8acd9fd10f2ac8606a77281403dc6128903e6'
   /src/Generator:
-    newFile: !uuid '73e79d2eed37926c401666addef9719956da9cd9'
-    oldFile: !uuid '4149eabba55bc4bd4e666dd4e0a40e1f03becda6'
+    newFile: !uuid 'd94d477bc099b827b2419b626af0c720503bc71b'
+    oldFile: !uuid '73e79d2eed37926c401666addef9719956da9cd9'
   /src/Generator/LaravelCamel.php:
-    newFile: !uuid 'd8537ae3f136faa607f60d7cb4aa0b4e61f2cb90'
-    oldFile: null
-  /src/Generator/LaravelSnake.php:
-    newFile: !uuid 'ddf81d8c50529dfb011ff4a989db16cf17d6fa65'
-    oldFile: null
+    newFile: !uuid 'fe5530fcadfb3697ad02ed4cc2fdc80a9aa6e028'
+    oldFile: !uuid 'd8537ae3f136faa607f60d7cb4aa0b4e61f2cb90'
   /src/Generator/LaravelSoftDelCamel.php:
-    newFile: !uuid 'f19f487809fcbf34064d838e4cb4d3eeddb5996b'
-    oldFile: null
-  /src/Generator/LaravelSoftDelSnake.php:
-    newFile: !uuid '3d51d8168e5a0f50e88ad19848442bce9fce1e33'
-    oldFile: null
-  /src/Generator/LaravelStd.php:
-    newFile: null
-    oldFile: !uuid 'f44abe328a712c0a11a6d81cf6ec475e15f8f4b3'
-  /src/Generator/LaravelZx.php:
-    newFile: null
-    oldFile: !uuid '645757100359bcce38d9f91f92fb2fbec9b81b99'
+    newFile: !uuid 'fda562c7349c941c2dad1975b84becf69d40191e'
+    oldFile: !uuid 'f19f487809fcbf34064d838e4cb4d3eeddb5996b'
   /src/Template:
-    newFile: !uuid 'c7342bf96bcc7b347736b4afa479ce9099ab7eff'
-    oldFile: !uuid 'c3e8e21d4c1037125856e644f5cc9de6e29b39cd'
+    newFile: !uuid '4f3dda72768be78dfc3db7642cb627474059b55b'
+    oldFile: !uuid 'c7342bf96bcc7b347736b4afa479ce9099ab7eff'
   /src/Template/LaravelCamel:
-    newFile: !uuid '698d39354dc58f9b6c438bd461a6513b3913add9'
-    oldFile: null
-  /src/Template/LaravelCamel/Controller.template:
-    newFile: !uuid '007cded2549efc8db3fe801471548043b4e63af5'
-    oldFile: null
-  /src/Template/LaravelCamel/Model.template:
-    newFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
-    oldFile: null
-  /src/Template/LaravelCamel/Router.template:
-    newFile: !uuid 'e9c7c72973bc5bfc7b7d15e337075f393b371a4a'
-    oldFile: null
-  /src/Template/LaravelCamel/Service.template:
-    newFile: !uuid 'cc7ea7d49360e2a10e0dfee05aae43760af4652c'
-    oldFile: null
-  /src/Template/LaravelSnake:
-    newFile: !uuid '698d39354dc58f9b6c438bd461a6513b3913add9'
-    oldFile: null
-  /src/Template/LaravelSnake/Controller.template:
-    newFile: !uuid '007cded2549efc8db3fe801471548043b4e63af5'
-    oldFile: null
-  /src/Template/LaravelSnake/Model.template:
-    newFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
-    oldFile: null
-  /src/Template/LaravelSnake/Router.template:
-    newFile: !uuid 'e9c7c72973bc5bfc7b7d15e337075f393b371a4a'
-    oldFile: null
-  /src/Template/LaravelSnake/Service.template:
-    newFile: !uuid 'cc7ea7d49360e2a10e0dfee05aae43760af4652c'
-    oldFile: null
-  /src/Template/LaravelSoftDelCamel:
-    newFile: !uuid 'ee022fda3baa2f790f164482a78aac6f2f6484d2'
-    oldFile: null
-  /src/Template/LaravelSoftDelCamel/Controller.template:
-    newFile: !uuid '007cded2549efc8db3fe801471548043b4e63af5'
-    oldFile: null
-  /src/Template/LaravelSoftDelCamel/Model.template:
-    newFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
-    oldFile: null
-  /src/Template/LaravelSoftDelCamel/Router.template:
-    newFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
-    oldFile: null
-  /src/Template/LaravelSoftDelCamel/Service.template:
-    newFile: !uuid 'b16b5e1f2e794719c8698df24843bf1aa9f1b113'
-    oldFile: null
-  /src/Template/LaravelSoftDelSnake:
-    newFile: !uuid 'ee022fda3baa2f790f164482a78aac6f2f6484d2'
-    oldFile: null
-  /src/Template/LaravelSoftDelSnake/Controller.template:
-    newFile: !uuid '007cded2549efc8db3fe801471548043b4e63af5'
-    oldFile: null
-  /src/Template/LaravelSoftDelSnake/Model.template:
-    newFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
-    oldFile: null
-  /src/Template/LaravelSoftDelSnake/Router.template:
-    newFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
-    oldFile: null
-  /src/Template/LaravelSoftDelSnake/Service.template:
-    newFile: !uuid 'b16b5e1f2e794719c8698df24843bf1aa9f1b113'
-    oldFile: null
-  /src/Template/LaravelStd:
-    newFile: null
+    newFile: !uuid '2b1dcca1f19417152bc3aca504f57a86af6c4c67'
     oldFile: !uuid '698d39354dc58f9b6c438bd461a6513b3913add9'
-  /src/Template/LaravelStd/Controller.template:
-    newFile: null
-    oldFile: !uuid '007cded2549efc8db3fe801471548043b4e63af5'
-  /src/Template/LaravelStd/Model.template:
-    newFile: null
+  /src/Template/LaravelCamel/Model.template:
+    newFile: !uuid '447dc2c3f99f455b3134e660d237cc276e8d6337'
     oldFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
-  /src/Template/LaravelStd/Router.template:
-    newFile: null
-    oldFile: !uuid 'e9c7c72973bc5bfc7b7d15e337075f393b371a4a'
-  /src/Template/LaravelStd/Service.template:
-    newFile: null
-    oldFile: !uuid 'cc7ea7d49360e2a10e0dfee05aae43760af4652c'
-  /src/Template/LaravelZx:
-    newFile: null
+  /src/Template/LaravelSoftDelCamel:
+    newFile: !uuid '1c310a074ade1b39f7ac585fc950c8f1925c098e'
     oldFile: !uuid 'ee022fda3baa2f790f164482a78aac6f2f6484d2'
-  /src/Template/LaravelZx/Controller.template:
-    newFile: null
-    oldFile: !uuid '007cded2549efc8db3fe801471548043b4e63af5'
-  /src/Template/LaravelZx/Model.template:
-    newFile: null
+  /src/Template/LaravelSoftDelCamel/Model.template:
+    newFile: !uuid '447dc2c3f99f455b3134e660d237cc276e8d6337'
     oldFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
-  /src/Template/LaravelZx/Router.template:
-    newFile: null
-    oldFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
-  /src/Template/LaravelZx/Service.template:
-    newFile: null
-    oldFile: !uuid 'b16b5e1f2e794719c8698df24843bf1aa9f1b113'
   /tests:
-    newFile: !uuid '4144d5bb8dd695c4d0e2f5f81e02f85cf0df777a'
-    oldFile: !uuid 'd282d3288ae81350177042c434dc5607eb710a6e'
+    newFile: !uuid 'f710a21e0adaef2876eede652de980a8eb0c7f05'
+    oldFile: !uuid '4144d5bb8dd695c4d0e2f5f81e02f85cf0df777a'
   /tests/test.php:
-    newFile: !uuid 'a0bec4e82da6ab157536a7a68db3fee05fc1e479'
-    oldFile: !uuid 'ff5a7839cc9d8becd37bdcb94f4465c007c72a23'
-gitCommitId: !uuid 'c22c46de314d86dd9b2c4d598e2b1ca3996efe58'
-renames:
-  /src/Generator/LaravelCamel.php: /src/Generator/LaravelStd.php
-  /src/Generator/LaravelSnake.php: /src/Generator/LaravelStd.php
-  /src/Generator/LaravelSoftDelCamel.php: /src/Generator/LaravelZx.php
-  /src/Generator/LaravelSoftDelSnake.php: /src/Generator/LaravelZx.php
-  /src/Template/LaravelCamel/Controller.template: /src/Template/LaravelStd/Controller.template
-  /src/Template/LaravelCamel/Model.template: /src/Template/LaravelStd/Model.template
-  /src/Template/LaravelCamel/Router.template: /src/Template/LaravelStd/Router.template
-  /src/Template/LaravelCamel/Service.template: /src/Template/LaravelStd/Service.template
-  /src/Template/LaravelSnake/Controller.template: /src/Template/LaravelStd/Controller.template
-  /src/Template/LaravelSnake/Model.template: /src/Template/LaravelStd/Model.template
-  /src/Template/LaravelSnake/Router.template: /src/Template/LaravelStd/Router.template
-  /src/Template/LaravelSnake/Service.template: /src/Template/LaravelStd/Service.template
-  /src/Template/LaravelSoftDelCamel/Controller.template: /src/Template/LaravelStd/Controller.template
-  /src/Template/LaravelSoftDelCamel/Model.template: /src/Template/LaravelStd/Model.template
-  /src/Template/LaravelSoftDelCamel/Router.template: /src/Template/LaravelZx/Router.template
-  /src/Template/LaravelSoftDelCamel/Service.template: /src/Template/LaravelZx/Service.template
-  /src/Template/LaravelSoftDelSnake/Controller.template: /src/Template/LaravelStd/Controller.template
-  /src/Template/LaravelSoftDelSnake/Model.template: /src/Template/LaravelStd/Model.template
-  /src/Template/LaravelSoftDelSnake/Router.template: /src/Template/LaravelZx/Router.template
-  /src/Template/LaravelSoftDelSnake/Service.template: /src/Template/LaravelZx/Service.template
-revisionId: 3
+    newFile: !uuid 'c62e2c0a12bc83de643f9828c8cf1a8efd0a8180'
+    oldFile: !uuid 'a0bec4e82da6ab157536a7a68db3fee05fc1e479'
+gitCommitId: !uuid '7bac25e13b1a9997936a0653c168b49fc85e4341'
+renames: {
+  }
+revisionId: 4
