@@ -2,43 +2,43 @@
 branches: {
   }
 fileChange:
-  /README.md:
-    newFile: !uuid '7afbfe75d40cd8d36a1f0959f64c6a4ad245d4fa'
-    oldFile: !uuid 'b8cbfab2484475579377adb20844cdc64e4bf659'
   /src:
-    newFile: !uuid 'ba66db45cbeff1d5f2dbfd42a5e1763340fbb2e2'
-    oldFile: !uuid '93a8acd9fd10f2ac8606a77281403dc6128903e6'
+    newFile: !uuid '97288eea7630db3d7ff8f89f7f9f8199ad45b506'
+    oldFile: !uuid 'ba66db45cbeff1d5f2dbfd42a5e1763340fbb2e2'
   /src/Generator:
-    newFile: !uuid 'd94d477bc099b827b2419b626af0c720503bc71b'
-    oldFile: !uuid '73e79d2eed37926c401666addef9719956da9cd9'
-  /src/Generator/LaravelCamel.php:
-    newFile: !uuid 'fe5530fcadfb3697ad02ed4cc2fdc80a9aa6e028'
-    oldFile: !uuid 'd8537ae3f136faa607f60d7cb4aa0b4e61f2cb90'
+    newFile: !uuid '5ec7ca2d7ecf5054bda9f6e10ddaa4072d51a41b'
+    oldFile: !uuid 'd94d477bc099b827b2419b626af0c720503bc71b'
   /src/Generator/LaravelSoftDelCamel.php:
-    newFile: !uuid 'fda562c7349c941c2dad1975b84becf69d40191e'
-    oldFile: !uuid 'f19f487809fcbf34064d838e4cb4d3eeddb5996b'
+    newFile: !uuid '956337f6d015a57e5cabcb911a8c1b2cc5cc3514'
+    oldFile: !uuid 'fda562c7349c941c2dad1975b84becf69d40191e'
+  /src/Generator/LaravelSoftDelSnake.php:
+    newFile: !uuid '798568a76bf55c286c37841e9956eb07e6262059'
+    oldFile: !uuid '3d51d8168e5a0f50e88ad19848442bce9fce1e33'
   /src/Template:
-    newFile: !uuid '4f3dda72768be78dfc3db7642cb627474059b55b'
-    oldFile: !uuid 'c7342bf96bcc7b347736b4afa479ce9099ab7eff'
-  /src/Template/LaravelCamel:
-    newFile: !uuid '2b1dcca1f19417152bc3aca504f57a86af6c4c67'
-    oldFile: !uuid '698d39354dc58f9b6c438bd461a6513b3913add9'
-  /src/Template/LaravelCamel/Model.template:
-    newFile: !uuid '447dc2c3f99f455b3134e660d237cc276e8d6337'
-    oldFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
+    newFile: !uuid '3e8b0d7cbe9b823a4ca8524a228bcfd8275c2c7d'
+    oldFile: !uuid '4f3dda72768be78dfc3db7642cb627474059b55b'
   /src/Template/LaravelSoftDelCamel:
-    newFile: !uuid '1c310a074ade1b39f7ac585fc950c8f1925c098e'
-    oldFile: !uuid 'ee022fda3baa2f790f164482a78aac6f2f6484d2'
+    newFile: !uuid 'fd9cbd8b96b15c892be93bb1ac643589364ed760'
+    oldFile: !uuid '1c310a074ade1b39f7ac585fc950c8f1925c098e'
   /src/Template/LaravelSoftDelCamel/Model.template:
-    newFile: !uuid '447dc2c3f99f455b3134e660d237cc276e8d6337'
+    newFile: !uuid 'd662c35caed96e732b8dca81264fa5585c71af43'
+    oldFile: !uuid '447dc2c3f99f455b3134e660d237cc276e8d6337'
+  /src/Template/LaravelSoftDelCamel/Service.template:
+    newFile: !uuid 'cc7ea7d49360e2a10e0dfee05aae43760af4652c'
+    oldFile: !uuid 'b16b5e1f2e794719c8698df24843bf1aa9f1b113'
+  /src/Template/LaravelSoftDelSnake:
+    newFile: !uuid '41e4845afdb86889b7d4523a1ec36981cc2ef0f2'
+    oldFile: !uuid 'ee022fda3baa2f790f164482a78aac6f2f6484d2'
+  /src/Template/LaravelSoftDelSnake/Model.template:
+    newFile: !uuid 'd662c35caed96e732b8dca81264fa5585c71af43'
     oldFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
   /tests:
-    newFile: !uuid 'f710a21e0adaef2876eede652de980a8eb0c7f05'
-    oldFile: !uuid '4144d5bb8dd695c4d0e2f5f81e02f85cf0df777a'
+    newFile: !uuid '3f4f8c5ddb0d8c21767990d3972e8a7ad3c62b8e'
+    oldFile: !uuid 'f710a21e0adaef2876eede652de980a8eb0c7f05'
   /tests/test.php:
-    newFile: !uuid 'c62e2c0a12bc83de643f9828c8cf1a8efd0a8180'
-    oldFile: !uuid 'a0bec4e82da6ab157536a7a68db3fee05fc1e479'
-gitCommitId: !uuid '7bac25e13b1a9997936a0653c168b49fc85e4341'
+    newFile: !uuid 'bc846ef52b99f2faf8d658a8a769f056693b4602'
+    oldFile: !uuid 'c62e2c0a12bc83de643f9828c8cf1a8efd0a8180'
+gitCommitId: !uuid '9a6f4bda4c66d08797997cedc61ff8b2b5329ace'
 renames: {
   }
-revisionId: 4
+revisionId: 5
