@@ -3,12 +3,12 @@ branches: {
   }
 fileChange:
   /tests:
-    newFile: !uuid '7f923150e031a4957cc81d27a9dda424d8e20600'
-    oldFile: !uuid '3f4f8c5ddb0d8c21767990d3972e8a7ad3c62b8e'
-  /tests/test.php:
-    newFile: !uuid '44b6b068009bd674e1f37809b69183aedf1defe0'
-    oldFile: !uuid 'bc846ef52b99f2faf8d658a8a769f056693b4602'
-gitCommitId: !uuid 'f2f92f5f20296a84dedf2f8e64b23097fe4dd34c'
+    newFile: !uuid 'ccbf9f35d20f4a46b723a27c5363faf87c49e46d'
+    oldFile: !uuid '7f923150e031a4957cc81d27a9dda424d8e20600'
+  /tests/function.php:
+    newFile: !uuid '2a02d3afb5ed1ad6a0d22434de5217cc388f5b30'
+    oldFile: !uuid '361d05d05927d58a36c2fee0383bc413549a31aa'
+gitCommitId: !uuid '1551744e02aaa679db7433342cff8d6222ebf5f7'
 renames: {
   }
-revisionId: 6
+revisionId: 7
