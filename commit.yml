@@ -3,63 +3,98 @@ branches: {
   }
 fileChange:
   /src:
-    newFile: !uuid '750bb6e518ad6302e514d568b073d16ef44d5adb'
-    oldFile: !uuid '550235380c4f2d50ff70f350e76bc3e6dd300cb5'
+    newFile: !uuid 'be6a2f376aeeb4637fc19b0f7e9ebc9683267db9'
+    oldFile: !uuid '750bb6e518ad6302e514d568b073d16ef44d5adb'
   /src/Tools:
-    newFile: !uuid 'd4f04146c647d65d59126b5c84da64fa5deca293'
-    oldFile: null
+    newFile: !uuid '19d0508dc4d11f593d7bb3f29510a3eed4555a80'
+    oldFile: !uuid 'd4f04146c647d65d59126b5c84da64fa5deca293'
   /src/Tools/Utils:
+    newFile: null
+    oldFile: !uuid 'e8bdfe3d39b9db0e6d8f52c6ca2f809aca175916'
+  /src/Tools/Utils/Function.php:
+    newFile: null
+    oldFile: !uuid 'e35514f17db501914e5984720f346af0e52ef68e'
+  /src/Tools/Utils/GlobalCode.php:
+    newFile: null
+    oldFile: !uuid '35992745fb4ecfe684ac96debee9f11ef686d6f8'
+  /src/Tools/Utils/GlobalMsg.php:
+    newFile: null
+    oldFile: !uuid 'd096893d6cdf71f169be37befb11039bdbaa9702'
+  /src/Tools/Utils/ResponseTrait.php:
+    newFile: null
+    oldFile: !uuid '5a16d9e2fc5f737180687b8da768a9cb7011f7c5'
+  /src/Tools/laravel:
+    newFile: !uuid 'e7edd19b0220b6eb80bb7de25d080fe96c06b47d'
+    oldFile: null
+  /src/Tools/laravel/Utils:
     newFile: !uuid 'e8bdfe3d39b9db0e6d8f52c6ca2f809aca175916'
     oldFile: null
-  /src/Tools/Utils/Function.php:
+  /src/Tools/laravel/Utils/Function.php:
     newFile: !uuid 'e35514f17db501914e5984720f346af0e52ef68e'
     oldFile: null
-  /src/Tools/Utils/GlobalCode.php:
+  /src/Tools/laravel/Utils/GlobalCode.php:
     newFile: !uuid '35992745fb4ecfe684ac96debee9f11ef686d6f8'
     oldFile: null
-  /src/Tools/Utils/GlobalMsg.php:
+  /src/Tools/laravel/Utils/GlobalMsg.php:
     newFile: !uuid 'd096893d6cdf71f169be37befb11039bdbaa9702'
     oldFile: null
-  /src/Tools/Utils/ResponseTrait.php:
+  /src/Tools/laravel/Utils/ResponseTrait.php:
     newFile: !uuid '5a16d9e2fc5f737180687b8da768a9cb7011f7c5'
     oldFile: null
   /src/Tools/util:
+    newFile: null
+    oldFile: !uuid '438906667c2dfb1fcae0b289cd77d223978ffde4'
+  /src/Tools/util/GlobalCode.php:
+    newFile: null
+    oldFile: !uuid '32270c51e9dd2b2bc9643bf8fbbc2b252b9e95a3'
+  /src/Tools/util/GlobalMsg.php:
+    newFile: null
+    oldFile: !uuid '757f184fd208a79f491ad974cb59dc35fc3a2bf0'
+  /src/Tools/util/Http.php:
+    newFile: null
+    oldFile: !uuid 'c0be6a1a600e642707476d94b7e52d67c6581dbc'
+  /src/Tools/util/RedisCode.php:
+    newFile: null
+    oldFile: !uuid '71ce9b6a02e3318eff12ec1e63484eec639f0d61'
+  /src/Tools/util/ResponseTrait.php:
+    newFile: null
+    oldFile: !uuid 'd0dbd0a36a80b6a20c707fbb3d41e9df4b447b68'
+  /src/Tools/webman:
+    newFile: !uuid '869957e477cde84e41301e4f4765b737a5b348c0'
+    oldFile: null
+  /src/Tools/webman/util:
     newFile: !uuid '438906667c2dfb1fcae0b289cd77d223978ffde4'
     oldFile: null
-  /src/Tools/util/GlobalCode.php:
+  /src/Tools/webman/util/GlobalCode.php:
     newFile: !uuid '32270c51e9dd2b2bc9643bf8fbbc2b252b9e95a3'
     oldFile: null
-  /src/Tools/util/GlobalMsg.php:
+  /src/Tools/webman/util/GlobalMsg.php:
     newFile: !uuid '757f184fd208a79f491ad974cb59dc35fc3a2bf0'
     oldFile: null
-  /src/Tools/util/Http.php:
+  /src/Tools/webman/util/Http.php:
     newFile: !uuid 'c0be6a1a600e642707476d94b7e52d67c6581dbc'
     oldFile: null
-  /src/Tools/util/RedisCode.php:
+  /src/Tools/webman/util/RedisCode.php:
     newFile: !uuid '71ce9b6a02e3318eff12ec1e63484eec639f0d61'
     oldFile: null
-  /src/Tools/util/ResponseTrait.php:
+  /src/Tools/webman/util/ResponseTrait.php:
     newFile: !uuid 'd0dbd0a36a80b6a20c707fbb3d41e9df4b447b68'
     oldFile: null
-  /src/Utils:
-    newFile: null
-    oldFile: !uuid 'e8bdfe3d39b9db0e6d8f52c6ca2f809aca175916'
-  /src/Utils/Function.php:
-    newFile: null
-    oldFile: !uuid 'e35514f17db501914e5984720f346af0e52ef68e'
-  /src/Utils/GlobalCode.php:
-    newFile: null
-    oldFile: !uuid '35992745fb4ecfe684ac96debee9f11ef686d6f8'
-  /src/Utils/GlobalMsg.php:
-    newFile: null
-    oldFile: !uuid 'd096893d6cdf71f169be37befb11039bdbaa9702'
-  /src/Utils/ResponseTrait.php:
-    newFile: null
-    oldFile: !uuid '5a16d9e2fc5f737180687b8da768a9cb7011f7c5'
-gitCommitId: !uuid 'b3966abd19efa64e0c382f5c810f64dee2f5afd7'
+  /tests:
+    newFile: !uuid 'e5972f1e3e145ab5de4b17e717a9359938affbd8'
+    oldFile: !uuid '247e71b8f2ea2c0ef42270c35b856a89c7a3a7cf'
+  /tests/test.php:
+    newFile: !uuid '2a46d1adf3f123234eccaee527f6898f32bfa47e'
+    oldFile: !uuid 'c88ac93a35d4ef18d98d6e8dd82f385505d54b06'
+gitCommitId: !uuid 'fb89c9ca1a4cfbcda5938a45ee0a2bd8afd32058'
 renames:
-  /src/Tools/Utils/Function.php: /src/Utils/Function.php
-  /src/Tools/Utils/GlobalCode.php: /src/Utils/GlobalCode.php
-  /src/Tools/Utils/GlobalMsg.php: /src/Utils/GlobalMsg.php
-  /src/Tools/Utils/ResponseTrait.php: /src/Utils/ResponseTrait.php
-revisionId: 13
+  /src/Tools/laravel/Utils/Function.php: /src/Tools/Utils/Function.php
+  /src/Tools/laravel/Utils/GlobalCode.php: /src/Tools/Utils/GlobalCode.php
+  /src/Tools/laravel/Utils/GlobalMsg.php: /src/Tools/Utils/GlobalMsg.php
+  /src/Tools/laravel/Utils/ResponseTrait.php: /src/Tools/Utils/ResponseTrait.php
+  /src/Tools/webman/util/GlobalCode.php: /src/Tools/util/GlobalCode.php
+  /src/Tools/webman/util/GlobalMsg.php: /src/Tools/util/GlobalMsg.php
+  /src/Tools/webman/util/Http.php: /src/Tools/util/Http.php
+  /src/Tools/webman/util/RedisCode.php: /src/Tools/util/RedisCode.php
+  /src/Tools/webman/util/ResponseTrait.php: /src/Tools/util/ResponseTrait.php
+revisionId: 14
