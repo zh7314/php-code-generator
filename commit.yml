@@ -3,51 +3,63 @@ branches: {
   }
 fileChange:
   /src:
-    newFile: !uuid '550235380c4f2d50ff70f350e76bc3e6dd300cb5'
-    oldFile: !uuid 'df89ca1f307fe3a908877414329bccb4616de085'
-  /src/Template:
-    newFile: !uuid 'eaa04216de3fc33c0ba4ee497b341b1836486450'
-    oldFile: !uuid 'ede67b60b48f18c09b236f9588d73617791d41d7'
-  /src/Template/LaravelCamel:
-    newFile: !uuid '0e348287f8a1395c5cd1f94de639ee6e6663e7fb'
-    oldFile: !uuid 'ed78fea4b1e2d29c10160e81f557193005925351'
-  /src/Template/LaravelCamel/Model.template:
-    newFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
-    oldFile: !uuid '447dc2c3f99f455b3134e660d237cc276e8d6337'
-  /src/Template/LaravelCamel/Service.template:
-    newFile: !uuid '9674297dadebcdf3a3912a65fd76f89e011f4d9b'
-    oldFile: !uuid '672f5df2a8cb4440899a55c3c1f5f29e91e73a11'
-  /src/Template/LaravelSnake:
-    newFile: !uuid '22dfad01eeabc5ff6d9bb8b8347b9cfe0e90b24e'
-    oldFile: !uuid 'a3b155f0df1be9d8ca86cb94b3f893ea9c670c1e'
-  /src/Template/LaravelSnake/Model.template:
-    newFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
-    oldFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
-  /src/Template/WebmanCamel:
-    newFile: !uuid 'ccc5ced6795d491f46d27c5d7e868d78d10932c6'
-    oldFile: !uuid 'ed78fea4b1e2d29c10160e81f557193005925351'
-  /src/Template/WebmanCamel/Controller.template:
-    newFile: !uuid 'bb118fcfd195714599c6cfd62741ccd998c2eacb'
-    oldFile: !uuid '441baec5f2de8db9eaa9cc9dc91eb5563aa6f8e6'
-  /src/Template/WebmanCamel/Model.template:
-    newFile: !uuid '5b95ebdf940c129c33d78fe4dbb4bbe84429130d'
-    oldFile: !uuid '447dc2c3f99f455b3134e660d237cc276e8d6337'
-  /src/Template/WebmanCamel/Router.template:
-    newFile: !uuid 'c7299f1d529214f516566b52d8a8a9ba25869d9b'
-    oldFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
-  /src/Template/WebmanSnake:
-    newFile: !uuid 'ccc5ced6795d491f46d27c5d7e868d78d10932c6'
-    oldFile: !uuid 'a3b155f0df1be9d8ca86cb94b3f893ea9c670c1e'
-  /src/Template/WebmanSnake/Controller.template:
-    newFile: !uuid 'bb118fcfd195714599c6cfd62741ccd998c2eacb'
-    oldFile: !uuid '441baec5f2de8db9eaa9cc9dc91eb5563aa6f8e6'
-  /src/Template/WebmanSnake/Model.template:
-    newFile: !uuid '5b95ebdf940c129c33d78fe4dbb4bbe84429130d'
-    oldFile: !uuid '132bdf9937aab86a38a4ac76bea5c1cdd42331cd'
-  /src/Template/WebmanSnake/Router.template:
-    newFile: !uuid 'c7299f1d529214f516566b52d8a8a9ba25869d9b'
-    oldFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
-gitCommitId: !uuid '50d241af37148b370e67ed8dfaf661047d42d35e'
-renames: {
-  }
-revisionId: 12
+    newFile: !uuid '750bb6e518ad6302e514d568b073d16ef44d5adb'
+    oldFile: !uuid '550235380c4f2d50ff70f350e76bc3e6dd300cb5'
+  /src/Tools:
+    newFile: !uuid 'd4f04146c647d65d59126b5c84da64fa5deca293'
+    oldFile: null
+  /src/Tools/Utils:
+    newFile: !uuid 'e8bdfe3d39b9db0e6d8f52c6ca2f809aca175916'
+    oldFile: null
+  /src/Tools/Utils/Function.php:
+    newFile: !uuid 'e35514f17db501914e5984720f346af0e52ef68e'
+    oldFile: null
+  /src/Tools/Utils/GlobalCode.php:
+    newFile: !uuid '35992745fb4ecfe684ac96debee9f11ef686d6f8'
+    oldFile: null
+  /src/Tools/Utils/GlobalMsg.php:
+    newFile: !uuid 'd096893d6cdf71f169be37befb11039bdbaa9702'
+    oldFile: null
+  /src/Tools/Utils/ResponseTrait.php:
+    newFile: !uuid '5a16d9e2fc5f737180687b8da768a9cb7011f7c5'
+    oldFile: null
+  /src/Tools/util:
+    newFile: !uuid '438906667c2dfb1fcae0b289cd77d223978ffde4'
+    oldFile: null
+  /src/Tools/util/GlobalCode.php:
+    newFile: !uuid '32270c51e9dd2b2bc9643bf8fbbc2b252b9e95a3'
+    oldFile: null
+  /src/Tools/util/GlobalMsg.php:
+    newFile: !uuid '757f184fd208a79f491ad974cb59dc35fc3a2bf0'
+    oldFile: null
+  /src/Tools/util/Http.php:
+    newFile: !uuid 'c0be6a1a600e642707476d94b7e52d67c6581dbc'
+    oldFile: null
+  /src/Tools/util/RedisCode.php:
+    newFile: !uuid '71ce9b6a02e3318eff12ec1e63484eec639f0d61'
+    oldFile: null
+  /src/Tools/util/ResponseTrait.php:
+    newFile: !uuid 'd0dbd0a36a80b6a20c707fbb3d41e9df4b447b68'
+    oldFile: null
+  /src/Utils:
+    newFile: null
+    oldFile: !uuid 'e8bdfe3d39b9db0e6d8f52c6ca2f809aca175916'
+  /src/Utils/Function.php:
+    newFile: null
+    oldFile: !uuid 'e35514f17db501914e5984720f346af0e52ef68e'
+  /src/Utils/GlobalCode.php:
+    newFile: null
+    oldFile: !uuid '35992745fb4ecfe684ac96debee9f11ef686d6f8'
+  /src/Utils/GlobalMsg.php:
+    newFile: null
+    oldFile: !uuid 'd096893d6cdf71f169be37befb11039bdbaa9702'
+  /src/Utils/ResponseTrait.php:
+    newFile: null
+    oldFile: !uuid '5a16d9e2fc5f737180687b8da768a9cb7011f7c5'
+gitCommitId: !uuid 'b3966abd19efa64e0c382f5c810f64dee2f5afd7'
+renames:
+  /src/Tools/Utils/Function.php: /src/Utils/Function.php
+  /src/Tools/Utils/GlobalCode.php: /src/Utils/GlobalCode.php
+  /src/Tools/Utils/GlobalMsg.php: /src/Utils/GlobalMsg.php
+  /src/Tools/Utils/ResponseTrait.php: /src/Utils/ResponseTrait.php
+revisionId: 13
