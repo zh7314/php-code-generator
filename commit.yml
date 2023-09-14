@@ -2,22 +2,13 @@
 branches: {
   }
 fileChange:
-  /src:
-    newFile: !uuid '2a430600e41145114f7c0e0bfd644460899e7c01'
-    oldFile: !uuid '59e34a24825a9f17256bd42b51f8e099fd258a86'
-  /src/Generator:
-    newFile: !uuid '81013aa108743d7953d86ea8b4eff787684ffa99'
-    oldFile: !uuid '8231620096133a59fd240b0d08fd2985a3bba48c'
-  /src/Generator/GoravelSnake.php:
-    newFile: !uuid '0eea1897b30f7abcf6b64a66a51abd313085ffb0'
-    oldFile: null
-  /src/Tool:
-    newFile: !uuid 'ef5ff37166292e54a2f904eb5f80dc1d821d9075'
-    oldFile: !uuid '47ce36d6f25c69be85a3a2f4a2da6e725c337822'
-  /src/Tool/MysqlOperation.php:
-    newFile: !uuid '44d3e87cfb7a29d05c51e3e0b542924d5024e285'
-    oldFile: !uuid '171ad5649a323db03753eac708b64d6d2f51385b'
-gitCommitId: !uuid 'c12794de80ff0ac22d65adf9e5a9be7bc189f383'
+  /tests:
+    newFile: !uuid 'b7962215a997576b5135b95fa80078d0d30bde7f'
+    oldFile: !uuid 'bb5dd2b356e2c92ce7d2e73322d2fc227df33f6e'
+  /tests/test.php:
+    newFile: !uuid '6a70be01a8f072f71f3fc942720e43ec3d455b06'
+    oldFile: !uuid '87e537d361fdbfa35eff221c13315bbd74b752aa'
+gitCommitId: !uuid '34847c42c5923685ce837abac9ebacf0ef607b80'
 renames: {
   }
-revisionId: 23
+revisionId: 24
