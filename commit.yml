@@ -2,49 +2,13 @@
 branches: {
   }
 fileChange:
-  /src:
-    newFile: !uuid 'c3094843acb27d87e9edd8285dab9bdd2e4df420'
-    oldFile: !uuid 'eefa33594985e7ae985bf3cea4ada286716e9946'
-  /src/BaseGenerator.php:
-    newFile: null
-    oldFile: !uuid 'e305df8558b94a838925cc91469d7b5e0c10d3e0'
-  /src/Generator:
-    newFile: !uuid '9c46dd6b20bdf6aedd557a04729974a0d51140c2'
-    oldFile: !uuid '646d91e8af81a83a31325c9a6776caaa0ebdb260'
-  /src/Generator.php:
-    newFile: !uuid 'e93aa0ffc6c2ea0a00dcc2540d2a57ca2c8c4c26'
-    oldFile: null
-  /src/Generator/Goravel.php:
-    newFile: !uuid '006b5849eb4f899ab8928b252be8cc6e99647785'
-    oldFile: !uuid '8b168a1973d8562df8c9c5fb3629159853d6b99c'
-  /src/Generator/Laravel.php:
-    newFile: !uuid '0c0fc38c4ebf5ee9ef4ecd9b3c962b3936c14955'
-    oldFile: !uuid 'db117a33459069432ea2334206a9b5c19496a6e6'
-  /src/Generator/LaravelCamel.php:
-    newFile: !uuid '8b42d460e3ae2d0812781306f6018b84688d73ee'
-    oldFile: !uuid '1f3858a2f7e07064481b753f63206aabf4b6f375'
-  /src/Generator/LaravelSnake.php:
-    newFile: !uuid 'a10387aaf4620fd8972600ab0591fe745997b88e'
-    oldFile: !uuid 'd5e368c81344ec37a1b32437c044910b6499c07e'
-  /src/Generator/LaravelSoftDelZx.php:
-    newFile: !uuid '912deba90956c36a2e127e9520d8ac5232830eac'
-    oldFile: !uuid 'fe1e8289dc342bac674a4da3e3cc8b9c6b6695ec'
-  /src/Generator/Webman.php:
-    newFile: !uuid '4186cf7fb6ebd77248f868d7cae3fd2564d9acfb'
-    oldFile: !uuid '4d409e7f0b51cd3b0a4c5b6ba6abbedba996e94b'
-  /src/Generator/WebmanCamel.php:
-    newFile: !uuid '6f218d59153fd40ca726ee831e9a7d32c1519c56'
-    oldFile: !uuid '85c10f04c16ec43bead7ecdedd05cc406bdb5bd6'
-  /src/Generator/WebmanSnake.php:
-    newFile: !uuid 'b4604501842b022274346f53f47dddc071668a9b'
-    oldFile: !uuid 'a724a5f4d6f4d047c9b2ac5b65feae050ea46c43'
-  /src/Tool:
-    newFile: !uuid '2b9ebfc31d3334dbf0ea56307dfd97de7c549e42'
-    oldFile: !uuid '94949144f2ef312c0ac89d37b1a0e4895e9e70a2'
-  /src/Tool/File.php:
-    newFile: !uuid '9278cf2768034fdad709e4fc25d0c2e8ce7ec164'
-    oldFile: !uuid '5aa46ffc34779faa9f7f5f0f63490faa2989c06f'
-gitCommitId: !uuid '6a325830c4e4ad6cd004bea71da64c81a45ef0af'
-renames:
-  /src/Generator.php: /src/BaseGenerator.php
-revisionId: 28
+  /tests:
+    newFile: !uuid '797fb2fed54cddaca044dfc83e72e89f772969fa'
+    oldFile: !uuid 'eec3e436fbc16917b682133828457334de63dece'
+  /tests/test.php:
+    newFile: !uuid '3192f518f0cd16082be323a1556adb254c373157'
+    oldFile: !uuid 'ac15bd6d53c792f98f8494a62fc846fe4583315d'
+gitCommitId: !uuid '67106a0e5ba7fd84172ea90cc2f901fd3ee19e8a'
+renames: {
+  }
+revisionId: 29
