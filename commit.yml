@@ -3,51 +3,112 @@ branches: {
   }
 fileChange:
   /src:
-    newFile: !uuid '376c48ce025c3b9c19e3abebe61dafbdf8cb9fb6'
-    oldFile: !uuid '1d05ffec197bf155ed3ca0ca1dcaf58153ea08c9'
+    newFile: !uuid 'eefa33594985e7ae985bf3cea4ada286716e9946'
+    oldFile: !uuid '376c48ce025c3b9c19e3abebe61dafbdf8cb9fb6'
+  /src/BaseGenerator.php:
+    newFile: !uuid 'e305df8558b94a838925cc91469d7b5e0c10d3e0'
+    oldFile: !uuid 'c38b0eae89ee787bf2caf67d9b61f95056e5dd97'
   /src/Generator:
-    newFile: !uuid 'b25d9c1eb21a10f6af0d0b4055c514c30f03ab88'
-    oldFile: !uuid '81013aa108743d7953d86ea8b4eff787684ffa99'
+    newFile: !uuid '646d91e8af81a83a31325c9a6776caaa0ebdb260'
+    oldFile: !uuid 'b25d9c1eb21a10f6af0d0b4055c514c30f03ab88'
+  /src/Generator/Goravel.php:
+    newFile: !uuid '8b168a1973d8562df8c9c5fb3629159853d6b99c'
+    oldFile: null
   /src/Generator/GoravelSnake.php:
-    newFile: !uuid '7fcb638328bdf3f1d301501122226856d9aa8118'
-    oldFile: !uuid '0eea1897b30f7abcf6b64a66a51abd313085ffb0'
+    newFile: null
+    oldFile: !uuid '7fcb638328bdf3f1d301501122226856d9aa8118'
+  /src/Generator/Laravel.php:
+    newFile: !uuid 'db117a33459069432ea2334206a9b5c19496a6e6'
+    oldFile: null
+  /src/Generator/Webman.php:
+    newFile: !uuid '4d409e7f0b51cd3b0a4c5b6ba6abbedba996e94b'
+    oldFile: null
   /src/Template:
-    newFile: !uuid '891c53f02d5e9560408e7c308f69ac35efae25a3'
-    oldFile: !uuid 'c0fb2ef646db851ee38d8a1d6610c84e745be7ba'
-  /src/Template/GoravelSnake:
-    newFile: !uuid '3cfbc1def08ec2a7ada58ba6e92fc7a43cbd7926'
+    newFile: !uuid 'ef223684702ad48770f02631e271f8966cce9d5c'
+    oldFile: !uuid '891c53f02d5e9560408e7c308f69ac35efae25a3'
+  /src/Template/Goravel:
+    newFile: !uuid 'cb7752504c1ac6addda6890b1af870aefa5b4bee'
     oldFile: null
-  /src/Template/GoravelSnake/Controller.template:
-    newFile: !uuid 'b3f975c28e4f0acbac49178610de534c03e65ab2'
+  /src/Template/Goravel/Controller.template:
+    newFile: !uuid '19a43ffcb9af46be84ef5cec401464c4124f1ec9'
     oldFile: null
-  /src/Template/GoravelSnake/Model.template:
+  /src/Template/Goravel/Model.template:
     newFile: !uuid 'abaf541e8b9bc7217890fe2de3524b8b92a657dd'
     oldFile: null
+  /src/Template/Goravel/Request.template:
+    newFile: !uuid 'e9110c9629d0e38323ed8c631a358d3b404c145d'
+    oldFile: null
+  /src/Template/Goravel/Router.template:
+    newFile: !uuid '99917116326ea978cd677dc6aeea76f6ac4c834a'
+    oldFile: null
+  /src/Template/Goravel/Service.template:
+    newFile: !uuid '0de39fec8bd93e47fe3f7c974af0e3b6566fbc72'
+    oldFile: null
+  /src/Template/GoravelSnake:
+    newFile: null
+    oldFile: !uuid '3cfbc1def08ec2a7ada58ba6e92fc7a43cbd7926'
+  /src/Template/GoravelSnake/Controller.template:
+    newFile: null
+    oldFile: !uuid 'b3f975c28e4f0acbac49178610de534c03e65ab2'
+  /src/Template/GoravelSnake/Model.template:
+    newFile: null
+    oldFile: !uuid 'abaf541e8b9bc7217890fe2de3524b8b92a657dd'
   /src/Template/GoravelSnake/Request.template:
-    newFile: !uuid '906f5e8fa55d24f1349cd9f07c703923d6bc312b'
-    oldFile: null
+    newFile: null
+    oldFile: !uuid '906f5e8fa55d24f1349cd9f07c703923d6bc312b'
   /src/Template/GoravelSnake/Router.template:
-    newFile: !uuid 'e2ed7827984e647201241a7bddaaf4c97ce1680d'
-    oldFile: null
+    newFile: null
+    oldFile: !uuid 'e2ed7827984e647201241a7bddaaf4c97ce1680d'
   /src/Template/GoravelSnake/Service.template:
-    newFile: !uuid 'c632c629ccc4d27100be781f20c2e21232aed7e5'
+    newFile: null
+    oldFile: !uuid 'c632c629ccc4d27100be781f20c2e21232aed7e5'
+  /src/Template/Laravel:
+    newFile: !uuid '22dfad01eeabc5ff6d9bb8b8347b9cfe0e90b24e'
+    oldFile: null
+  /src/Template/Laravel/Controller.template:
+    newFile: !uuid '441baec5f2de8db9eaa9cc9dc91eb5563aa6f8e6'
+    oldFile: null
+  /src/Template/Laravel/Model.template:
+    newFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
+    oldFile: null
+  /src/Template/Laravel/Router.template:
+    newFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
+    oldFile: null
+  /src/Template/Laravel/Service.template:
+    newFile: !uuid '672f5df2a8cb4440899a55c3c1f5f29e91e73a11'
+    oldFile: null
+  /src/Template/Webman:
+    newFile: !uuid '1a395bf7dacb63222853bdbd8f50115e79dd9b02'
+    oldFile: null
+  /src/Template/Webman/Controller.template:
+    newFile: !uuid 'bb118fcfd195714599c6cfd62741ccd998c2eacb'
+    oldFile: null
+  /src/Template/Webman/Model.template:
+    newFile: !uuid '5b95ebdf940c129c33d78fe4dbb4bbe84429130d'
+    oldFile: null
+  /src/Template/Webman/Router.template:
+    newFile: !uuid 'c7299f1d529214f516566b52d8a8a9ba25869d9b'
+    oldFile: null
+  /src/Template/Webman/Service.template:
+    newFile: !uuid '9674297dadebcdf3a3912a65fd76f89e011f4d9b'
     oldFile: null
   /src/Tool:
-    newFile: !uuid 'fc36fe0c2f7fd1d56828ef93d81f356ba4af649b'
-    oldFile: !uuid '35247f19da09c6d373b00cdfee128aa6fbe402ac'
+    newFile: !uuid '94949144f2ef312c0ac89d37b1a0e4895e9e70a2'
+    oldFile: !uuid 'fc36fe0c2f7fd1d56828ef93d81f356ba4af649b'
   /src/Tool/File.php:
-    newFile: !uuid '655a94b9a880949986ed924bd0848983bd631e80'
-    oldFile: !uuid '6ba7552d97ad58c1d08556c59355922d21c3df60'
-  /src/Tool/MysqlOperation.php:
-    newFile: !uuid '489af14da9b96cfd4d9aeedfabcfc361eb298518'
-    oldFile: !uuid 'da7aef379113d2045dfa38cc9fe8dcf6d628313a'
+    newFile: !uuid '5aa46ffc34779faa9f7f5f0f63490faa2989c06f'
+    oldFile: !uuid '655a94b9a880949986ed924bd0848983bd631e80'
   /tests:
-    newFile: !uuid '05a45f1ac8690682666cb4015583a0e1b7305884'
-    oldFile: !uuid '18ce26390ed39c8d17edf77e1e3e1e8bd5288ac1'
+    newFile: !uuid 'eec3e436fbc16917b682133828457334de63dece'
+    oldFile: !uuid '05a45f1ac8690682666cb4015583a0e1b7305884'
   /tests/test.php:
-    newFile: !uuid '10a12f9b562966e3a42dece8ba2b7624bfaa81c6'
-    oldFile: !uuid '6a70be01a8f072f71f3fc942720e43ec3d455b06'
-gitCommitId: !uuid '6e5a62757938314d8f544a9ebc638e934f10a1af'
-renames: {
-  }
-revisionId: 26
+    newFile: !uuid 'ac15bd6d53c792f98f8494a62fc846fe4583315d'
+    oldFile: !uuid '10a12f9b562966e3a42dece8ba2b7624bfaa81c6'
+gitCommitId: !uuid '860bc9ebd099fcf24e4fe8e4f5430b28aab08eb9'
+renames:
+  /src/Generator/Goravel.php: /src/Generator/GoravelSnake.php
+  /src/Generator/Laravel.php: /src/Generator/GoravelSnake.php
+  /src/Generator/Webman.php: /src/Generator/GoravelSnake.php
+  /src/Template/Goravel/Controller.template: /src/Template/GoravelSnake/Controller.template
+  /src/Template/Goravel/Model.template: /src/Template/GoravelSnake/Model.template
+revisionId: 27
