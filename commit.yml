@@ -3,30 +3,24 @@ branches: {
   }
 fileChange:
   /src:
-    newFile: !uuid 'e8b1a7aa7ee7e0d0c273234077070d3028e6122a'
-    oldFile: !uuid '795dfdbda4ddf0a7d081927106166263bab39b5d'
+    newFile: !uuid '82edeb6af2a29a8588fc3cbfd6caefd49ec1ef4b'
+    oldFile: !uuid 'e8b1a7aa7ee7e0d0c273234077070d3028e6122a'
   /src/Generator:
-    newFile: !uuid '3567ebe7d272b1beddc26e2e35865887d56cdd62'
-    oldFile: !uuid '5b9bf61e8628704b10d44d0f115255e144d36027'
-  /src/Generator/Goravel.php:
-    newFile: !uuid '39b060719ede2afed2a97b634b0f9e2b05f95fd1'
-    oldFile: !uuid '7b11128ade588cb67c0524a03efa468992b46cd3'
+    newFile: !uuid 'b609cedbb29d64761f36ca9ceaee5fd799ed6c24'
+    oldFile: !uuid '3567ebe7d272b1beddc26e2e35865887d56cdd62'
   /src/Generator/Laravel.php:
-    newFile: !uuid '46c6a1d7261a0ebf6dfe6f3aa59ae8164a62760c'
-    oldFile: !uuid '1dde36b5bd61eee829b0cd207edc5934f21d06b4'
-  /src/Generator/LaravelSoftDelZx.php:
-    newFile: !uuid '71ee92b04fb3923c0b8cf8503b92407aac845075'
-    oldFile: !uuid '53da9c661f71f60587a154badfedfdb04c5dcf49'
-  /src/Template:
-    newFile: !uuid '0130bc44ce7b1b1ff0801e5c4fe238b57100d8a0'
-    oldFile: !uuid 'e4ca140da2c4f641a382163b816f44b204c5e7de'
-  /src/Template/LaravelSoftDelZx:
-    newFile: !uuid '369633b68a35e63a8acda22f6a818467ba0e5ca6'
-    oldFile: !uuid 'faa7b2a03c09d4c7111303a42129c05a9f095450'
-  /src/Template/LaravelSoftDelZx/Model.template:
-    newFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
-    oldFile: !uuid 'd662c35caed96e732b8dca81264fa5585c71af43'
-gitCommitId: !uuid 'ac479b9aa8a17ad4effd937b1e97afe19f1df79a'
+    newFile: !uuid '3e9f584c6adcce175b68a467770e3b96dab1bd3d'
+    oldFile: !uuid '46c6a1d7261a0ebf6dfe6f3aa59ae8164a62760c'
+  /src/Generator/Webman.php:
+    newFile: !uuid 'ca564b1cac944f42c8e33052d056d66f4f89248c'
+    oldFile: !uuid 'fd459040cf9fdf16bed7e8fbfd07acec54f31f0f'
+  /tests:
+    newFile: !uuid '428da8592f9a2bc14160a983631b3276c0906e90'
+    oldFile: !uuid 'b6a3c44757076adba628924a9099833e9ac78522'
+  /tests/test.php:
+    newFile: !uuid 'a8c15a7240b223cefdd502db6980cf0e3a1459a7'
+    oldFile: !uuid '066cb9b0d9f7db67ac2671e22450aea5376f6326'
+gitCommitId: !uuid '184e4daada7a2f1a98149781da78fc2791e97a0f'
 renames: {
   }
-revisionId: 34
+revisionId: 35
