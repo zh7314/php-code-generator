@@ -3,36 +3,111 @@ branches: {
   }
 fileChange:
   /src:
-    newFile: !uuid 'ae9dedae411ac2b886e194f727ce28c12154ce04'
-    oldFile: !uuid '9be9838c960b197477df0f7d3f65d7b1f13d1d00'
+    newFile: !uuid '795dfdbda4ddf0a7d081927106166263bab39b5d'
+    oldFile: !uuid 'ae9dedae411ac2b886e194f727ce28c12154ce04'
   /src/Generator:
-    newFile: !uuid 'dcc119657bf1d02489ddf2071e33d93b84f0f1bc'
-    oldFile: !uuid 'cd1b9ead9ebb057aa0b2b82995753cc6bc4b1233'
+    newFile: !uuid '5b9bf61e8628704b10d44d0f115255e144d36027'
+    oldFile: !uuid 'dcc119657bf1d02489ddf2071e33d93b84f0f1bc'
   /src/Generator/Goravel.php:
-    newFile: !uuid 'e4612307dc6a80eb5934a3cc697eeea4f0e3dd9c'
-    oldFile: !uuid 'b509dfc31a16d85efb96e9ccca41c5192e659bbb'
+    newFile: !uuid '7b11128ade588cb67c0524a03efa468992b46cd3'
+    oldFile: !uuid 'e4612307dc6a80eb5934a3cc697eeea4f0e3dd9c'
+  /src/Generator/Laravel.php:
+    newFile: !uuid '1dde36b5bd61eee829b0cd207edc5934f21d06b4'
+    oldFile: !uuid '0c0fc38c4ebf5ee9ef4ecd9b3c962b3936c14955'
+  /src/Generator/LaravelCamel.php:
+    newFile: null
+    oldFile: !uuid '8b42d460e3ae2d0812781306f6018b84688d73ee'
+  /src/Generator/LaravelSnake.php:
+    newFile: null
+    oldFile: !uuid 'a10387aaf4620fd8972600ab0591fe745997b88e'
+  /src/Generator/LaravelSoftDelZx.php:
+    newFile: !uuid '53da9c661f71f60587a154badfedfdb04c5dcf49'
+    oldFile: !uuid '912deba90956c36a2e127e9520d8ac5232830eac'
+  /src/Generator/Webman.php:
+    newFile: !uuid 'fd459040cf9fdf16bed7e8fbfd07acec54f31f0f'
+    oldFile: !uuid '4186cf7fb6ebd77248f868d7cae3fd2564d9acfb'
+  /src/Generator/WebmanCamel.php:
+    newFile: null
+    oldFile: !uuid '6f218d59153fd40ca726ee831e9a7d32c1519c56'
+  /src/Generator/WebmanSnake.php:
+    newFile: null
+    oldFile: !uuid 'b4604501842b022274346f53f47dddc071668a9b'
   /src/Template:
-    newFile: !uuid '2651c38d4838023219e73c7e4c57963ebb936be7'
-    oldFile: !uuid 'ef223684702ad48770f02631e271f8966cce9d5c'
+    newFile: !uuid 'e4ca140da2c4f641a382163b816f44b204c5e7de'
+    oldFile: !uuid '2651c38d4838023219e73c7e4c57963ebb936be7'
   /src/Template/Goravel:
-    newFile: !uuid '814e730529d4a24fc7a92ea8b9dd4c64713e1f9d'
-    oldFile: !uuid 'cb7752504c1ac6addda6890b1af870aefa5b4bee'
-  /src/Template/Goravel/Controller.template:
-    newFile: !uuid '5e8d74f28f7972ab7f5c5aab872017fb39054d75'
-    oldFile: !uuid '19a43ffcb9af46be84ef5cec401464c4124f1ec9'
+    newFile: !uuid 'aede91093bec4d83014210b2760826e37edaee71'
+    oldFile: !uuid '814e730529d4a24fc7a92ea8b9dd4c64713e1f9d'
   /src/Template/Goravel/Model.template:
-    newFile: !uuid '7ffe97b32c8af40da742272be557f85eca2a835d'
-    oldFile: !uuid 'abaf541e8b9bc7217890fe2de3524b8b92a657dd'
-  /src/Template/Goravel/Request.template:
-    newFile: !uuid 'ec5b1268a0228d6d4a38b2338527bd7349e8684d'
-    oldFile: !uuid 'e9110c9629d0e38323ed8c631a358d3b404c145d'
-  /src/Template/Goravel/Router.template:
-    newFile: !uuid '1dd3d670e2d28fe72bb0de5e1237ba3e87741582'
-    oldFile: !uuid '99917116326ea978cd677dc6aeea76f6ac4c834a'
-  /src/Template/Goravel/Service.template:
-    newFile: !uuid 'a517b08ad5b58fd3cfc8b60ebd941e3f98e72264'
-    oldFile: !uuid '0de39fec8bd93e47fe3f7c974af0e3b6566fbc72'
-gitCommitId: !uuid '159f3914a8ff965736c022c7b93df17f806ed010'
+    newFile: !uuid '01d7a5f4293c25e6a189b8346a23512851b6ce85'
+    oldFile: !uuid '7ffe97b32c8af40da742272be557f85eca2a835d'
+  /src/Template/LaravelCamel:
+    newFile: null
+    oldFile: !uuid '0e348287f8a1395c5cd1f94de639ee6e6663e7fb'
+  /src/Template/LaravelCamel/Controller.template:
+    newFile: null
+    oldFile: !uuid '441baec5f2de8db9eaa9cc9dc91eb5563aa6f8e6'
+  /src/Template/LaravelCamel/Model.template:
+    newFile: null
+    oldFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
+  /src/Template/LaravelCamel/Router.template:
+    newFile: null
+    oldFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
+  /src/Template/LaravelCamel/Service.template:
+    newFile: null
+    oldFile: !uuid '9674297dadebcdf3a3912a65fd76f89e011f4d9b'
+  /src/Template/LaravelSnake:
+    newFile: null
+    oldFile: !uuid '22dfad01eeabc5ff6d9bb8b8347b9cfe0e90b24e'
+  /src/Template/LaravelSnake/Controller.template:
+    newFile: null
+    oldFile: !uuid '441baec5f2de8db9eaa9cc9dc91eb5563aa6f8e6'
+  /src/Template/LaravelSnake/Model.template:
+    newFile: null
+    oldFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
+  /src/Template/LaravelSnake/Router.template:
+    newFile: null
+    oldFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
+  /src/Template/LaravelSnake/Service.template:
+    newFile: null
+    oldFile: !uuid '672f5df2a8cb4440899a55c3c1f5f29e91e73a11'
+  /src/Template/WebmanCamel:
+    newFile: null
+    oldFile: !uuid '1a395bf7dacb63222853bdbd8f50115e79dd9b02'
+  /src/Template/WebmanCamel/Controller.template:
+    newFile: null
+    oldFile: !uuid 'bb118fcfd195714599c6cfd62741ccd998c2eacb'
+  /src/Template/WebmanCamel/Model.template:
+    newFile: null
+    oldFile: !uuid '5b95ebdf940c129c33d78fe4dbb4bbe84429130d'
+  /src/Template/WebmanCamel/Router.template:
+    newFile: null
+    oldFile: !uuid 'c7299f1d529214f516566b52d8a8a9ba25869d9b'
+  /src/Template/WebmanCamel/Service.template:
+    newFile: null
+    oldFile: !uuid '9674297dadebcdf3a3912a65fd76f89e011f4d9b'
+  /src/Template/WebmanSnake:
+    newFile: null
+    oldFile: !uuid '1a395bf7dacb63222853bdbd8f50115e79dd9b02'
+  /src/Template/WebmanSnake/Controller.template:
+    newFile: null
+    oldFile: !uuid 'bb118fcfd195714599c6cfd62741ccd998c2eacb'
+  /src/Template/WebmanSnake/Model.template:
+    newFile: null
+    oldFile: !uuid '5b95ebdf940c129c33d78fe4dbb4bbe84429130d'
+  /src/Template/WebmanSnake/Router.template:
+    newFile: null
+    oldFile: !uuid 'c7299f1d529214f516566b52d8a8a9ba25869d9b'
+  /src/Template/WebmanSnake/Service.template:
+    newFile: null
+    oldFile: !uuid '9674297dadebcdf3a3912a65fd76f89e011f4d9b'
+  /tests:
+    newFile: !uuid 'b6a3c44757076adba628924a9099833e9ac78522'
+    oldFile: !uuid '797fb2fed54cddaca044dfc83e72e89f772969fa'
+  /tests/test.php:
+    newFile: !uuid '066cb9b0d9f7db67ac2671e22450aea5376f6326'
+    oldFile: !uuid '3192f518f0cd16082be323a1556adb254c373157'
+gitCommitId: !uuid 'dc8dff27c98572a0ff5022f92be122d340487314'
 renames: {
   }
-revisionId: 32
+revisionId: 33
