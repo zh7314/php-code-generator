@@ -3,15 +3,18 @@ branches: {
   }
 fileChange:
   /src:
-    newFile: !uuid '0a95d8ebd448b5ccebc8fd1a362045b7ca4daea6'
-    oldFile: !uuid '8cd61fd4ed4f41d7a719bdef38b009489fe510c5'
-  /src/Generator:
-    newFile: !uuid '2aafa45252cd1648c3d0ae9a8bda9948c4bc2a84'
-    oldFile: !uuid 'f9c0fea0c8aba6812274eca8367dbedd16208357'
-  /src/Generator/Goravel.php:
-    newFile: !uuid 'df4b984680ecc8081c5d7b1b39a24b34e8ea4c74'
-    oldFile: !uuid '0bea91cae34f81d5f699aa493fdeb4885b2a2703'
-gitCommitId: !uuid '28e3f2bab0d89bc7b11e388a70a5eb1c5350cd98'
+    newFile: !uuid '276aa49ba01258b4bb59f93a8eb29d6557313c30'
+    oldFile: !uuid '0a95d8ebd448b5ccebc8fd1a362045b7ca4daea6'
+  /src/Template:
+    newFile: !uuid '903f3158569dbd8ad942c5641a42c208ca57a058'
+    oldFile: !uuid 'fb33389accdfbe7945e6b2a7883f7f2a3d776185'
+  /src/Template/Goravel:
+    newFile: !uuid '4d076b9a6ba6dbbe0bac729d2e9c82f4f70aadca'
+    oldFile: !uuid 'a281e55954fe496476553bf82d572da2746ade85'
+  /src/Template/Goravel/Service.template:
+    newFile: !uuid 'c95a66692f918f459b3ee03cd9a18592ae847139'
+    oldFile: !uuid '34ca5d7ceb30cfebf84cf363b4c0dabf71f19d2c'
+gitCommitId: !uuid '90303530dc748fc65cb77b7214bd2c139bf6eb84'
 renames: {
   }
-revisionId: 47
+revisionId: 48
