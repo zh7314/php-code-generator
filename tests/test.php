@@ -65,6 +65,17 @@ MysqlOperation::setConnection($param);
 // Goravel::genRouter("table_name");
 
 /*
+ * hyperf生成器,参考项目: https://github.com/zh7314/zx-hyperf-website   https://gitee.com/open-php/zx-hyperf-website
+ * $camel true => case camel,true => case snake
+ */
+
+// Hyperf::genAllTable();
+// Hyperf::genAllRouter();
+
+// Hyperf::genTable("table_name");
+// Hyperf::genRouter("table_name");
+
+/*
  * drogon 生成器,配合使用项目: https://github.com/zh7314/zx-drogon-website   https://gitee.com/open-php/zx-drogon-website
  * $camel true => case camel,true => case snake
  */
