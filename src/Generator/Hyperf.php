@@ -191,13 +191,39 @@ EOF;
 
         $content = File::getFileContent(new self(), 'Model.template', self::getClassName());
 
-        $search = ['{upTableName}', '{tableName}'];
-        $replace = [$upTableName, $tableName];
+        $casts = self::genModelParam($tableName, $column, $camel);
+
+        $search = ['{upTableName}', '{tableName}', '{casts}'];
+        $replace = [$upTableName, $tableName, $casts];
         $content = str_replace($search, $replace, $content);
 
         $contents = self::$fileHeaer . PHP_EOL . $content;
 
         File::writeToFile($upTableName . self::$modelSuffix . self::$fileSuffix, self::$allModelPath, $contents);
+    }
+
+    public static function genModelParam(string $tableName, array $column, bool $camel = false)
+    {
+
+        $upTableName = ucfirst(Hump::camelize($tableName));
+
+        $lcTableName = lcfirst($upTableName);
+
+        $return = '';
+        $array = MysqlOperation::transforColumnMysqlToPHP($column);
+        foreach ($array as $k => $v) {
+            if (in_array($v['COLUMN_NAME'], self::$notDeal)) {
+                continue;
+            }
+            //蛇形转驼峰
+            $camel && $v['COLUMN_NAME'] = Hump::camelize($v['COLUMN_NAME']);
+
+            $str = <<<EOF
+            isset(\$where['{$v['COLUMN_NAME']}']) && \${$lcTableName}->{$v['COLUMN_NAME']} = \$where['{$v['COLUMN_NAME']}'];
+EOF;
+            $return = $return . $str . PHP_EOL;
+        }
+        return $return;
     }
 
     public static function genAllRouter()

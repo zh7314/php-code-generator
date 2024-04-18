@@ -5,9 +5,12 @@ use Hyperf\DbConnection\Model\Model;
 class {upTableName} extends Model {
 
     protected ?string $table = '{tableName}';
-    protected array $fillable = [];
-    protected $primaryKey = 'id';
-    public $timestamps = false;
 
-    protected array $casts = ['id' => 'integer', 'sex' => 'integer', 'status' => 'integer', 'is_admin' => 'integer', 'sort' => 'integer'];
+    protected array $fillable = [];
+
+    protected ?string $primaryKey = 'id';
+
+    public bool $timestamps = false;
+
+    protected array $casts = ${casts};
 }
