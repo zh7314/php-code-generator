@@ -1,12 +1,13 @@
-namespace App\Models;
+namespace App\Model;
 
-use Illuminate\Database\Eloquent\Model;
+use Hyperf\DbConnection\Model\Model;
 
 class {upTableName} extends Model {
 
-    protected $table = '{tableName}';
+    protected ?string $table = '{tableName}';
+    protected array $fillable = [];
     protected $primaryKey = 'id';
-    protected $guarded = [];
-
     public $timestamps = false;
+
+    protected array $casts = ['id' => 'integer', 'sex' => 'integer', 'status' => 'integer', 'is_admin' => 'integer', 'sort' => 'integer'];
 }

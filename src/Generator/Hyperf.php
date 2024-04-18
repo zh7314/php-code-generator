@@ -20,13 +20,13 @@ class Hyperf extends Generator
     //模型文件后缀
     protected static $modelSuffix = '';
     //控制器文件路径
-    protected static $controllerPath = 'Controllers' . DIRECTORY_SEPARATOR . 'Admin';
+    protected static $controllerPath = 'Controller' . DIRECTORY_SEPARATOR . 'Admin';
     //服务文件路径
-    protected static $servicePath = 'Services' . DIRECTORY_SEPARATOR . 'Admin';
+    protected static $servicePath = 'Service' . DIRECTORY_SEPARATOR . 'Admin';
     //模型文件路径
-    protected static $modelPath = 'Models';
+    protected static $modelPath = 'Model';
     //应用根路径
-    protected static $appPath = 'app' . DIRECTORY_SEPARATOR . 'Http';
+    protected static $appPath = 'app';
     //控制器目录名称
     protected static $allControllerPath = '';
     //服务目录名称
@@ -110,7 +110,7 @@ class Hyperf extends Generator
             $camel && $v['COLUMN_NAME'] = Hump::camelize($v['COLUMN_NAME']);
 
             $str = <<<EOF
-            \$where['{$v['COLUMN_NAME']}'] = parameterCheck(\$request->input('{$v['COLUMN_NAME']}'), '{$v["DATA_TYPE"]}', {$default});
+            \$where['{$v['COLUMN_NAME']}'] = parameterCheck(\$this->request->input('{$v['COLUMN_NAME']}'), '{$v["DATA_TYPE"]}', {$default});
 EOF;
             $return = $return . $str . PHP_EOL;
         }

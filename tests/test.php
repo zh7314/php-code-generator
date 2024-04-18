@@ -11,6 +11,7 @@ include_once './../src/Generator/LaravelSoftDelZx.php';
 include_once './../src/Generator/Webman.php';
 include_once './../src/Generator/Goravel.php';
 include_once './../src/Generator/Drogon.php';
+include_once './../src/Generator/Hyperf.php';
 
 use ZX\Tool\MysqlOperation;
 use ZX\Generator\Laravel;
@@ -18,6 +19,7 @@ use ZX\Generator\LaravelSoftDelZx;
 use ZX\Generator\Webman;
 use ZX\Generator\Goravel;
 use ZX\Generator\Drogon;
+use ZX\Generator\Hyperf;
 
 $param = [
    'type' => 'mysql',
@@ -69,8 +71,8 @@ MysqlOperation::setConnection($param);
  * $camel true => case camel,true => case snake
  */
 
-// Hyperf::genAllTable();
-// Hyperf::genAllRouter();
+ Hyperf::genAllTable();
+ Hyperf::genAllRouter();
 
 // Hyperf::genTable("table_name");
 // Hyperf::genRouter("table_name");
