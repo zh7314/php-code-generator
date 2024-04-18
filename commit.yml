@@ -3,36 +3,24 @@ branches: {
   }
 fileChange:
   /src:
-    newFile: !uuid '6cb292d4b1990ce8137a0c7a0f72ac61fc0d5403'
-    oldFile: !uuid '95d4d097ff020fbc06b8825601f1a93a04d5f7e4'
+    newFile: !uuid '2094bc3eca17738780f08c11cfc05c4ccbab6c62'
+    oldFile: !uuid '6cb292d4b1990ce8137a0c7a0f72ac61fc0d5403'
   /src/Generator:
-    newFile: !uuid '896471ce6acb5ff6a4004e8f7134adde7cd36672'
-    oldFile: !uuid '589c5f6e8a5ce1043148d67b63683e7146f9aa74'
+    newFile: !uuid 'b75d6f62d0feeb8ee11ff3dde64a5e8b7b2fe5cd'
+    oldFile: !uuid '896471ce6acb5ff6a4004e8f7134adde7cd36672'
   /src/Generator/Hyperf.php:
-    newFile: !uuid 'b7ddcd317cf95dc5add527873994b15d82b4fd39'
-    oldFile: !uuid '7f5e4ce28e1a2c531a530c086edea78c7822f1d0'
+    newFile: !uuid '777db94e1381496bc87221e0d5f9da4d5be86f35'
+    oldFile: !uuid 'b7ddcd317cf95dc5add527873994b15d82b4fd39'
   /src/Template:
-    newFile: !uuid '9787122166a4a98a573325420f2bd7231a697f9c'
-    oldFile: !uuid 'fb6fae6d76d1e85c977e696a7d1fabea326d8b4a'
+    newFile: !uuid '666cc0a883bb90a6b523de0524363654452f523e'
+    oldFile: !uuid '9787122166a4a98a573325420f2bd7231a697f9c'
   /src/Template/Hyperf:
-    newFile: !uuid '0969dfaeab5437473b770ef85e11733634a79a5f'
-    oldFile: !uuid '22dfad01eeabc5ff6d9bb8b8347b9cfe0e90b24e'
-  /src/Template/Hyperf/Controller.template:
-    newFile: !uuid '927e5911ceaf971ac4bb2ed938d0a85758a06c8d'
-    oldFile: !uuid '441baec5f2de8db9eaa9cc9dc91eb5563aa6f8e6'
+    newFile: !uuid '2f1cf361f15931684a348687a065f9bc18e2f2aa'
+    oldFile: !uuid '0969dfaeab5437473b770ef85e11733634a79a5f'
   /src/Template/Hyperf/Model.template:
-    newFile: !uuid 'ea69c6d47634c2a92d3e204b399a330302a8d9e5'
-    oldFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
-  /src/Template/Hyperf/Router.template:
-    newFile: !uuid '3c79eff9cdd9a7589c4f7a41f595cb0a74a255b0'
-    oldFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
-  /tests:
-    newFile: !uuid 'a72568114736922a23048d8ce9924cf6e1ff3653'
-    oldFile: !uuid '3df08f16f28f8f36655f12c11f6af27720dbe819'
-  /tests/test.php:
-    newFile: !uuid '225a1ea5b0c38d21d9925249b14d42c57ca4ab25'
-    oldFile: !uuid '61a7198057a4c8648bb8b582157e01334b399d98'
-gitCommitId: !uuid '733b5acd290eefd0a29fce0fb9e82caf711d1aad'
+    newFile: !uuid '306896cec0c62aaa0a3a41ac17c89f2ea0238ac4'
+    oldFile: !uuid 'ea69c6d47634c2a92d3e204b399a330302a8d9e5'
+gitCommitId: !uuid 'f533d2e819041b9b7e2d563a1633d3a9f3bcc534'
 renames: {
   }
-revisionId: 61
+revisionId: 62
