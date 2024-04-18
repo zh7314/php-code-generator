@@ -2,43 +2,37 @@
 branches: {
   }
 fileChange:
-  /README.md:
-    newFile: !uuid '030c4514b13174a8bb20a4195290fecc07add41c'
-    oldFile: !uuid 'd9d9b620c38b7a72c0079fb5250e0a17fa0920a2'
   /src:
-    newFile: !uuid '95d4d097ff020fbc06b8825601f1a93a04d5f7e4'
-    oldFile: !uuid '880c941cbcdfa94c679c03e61dd7674bcc2da383'
+    newFile: !uuid '6cb292d4b1990ce8137a0c7a0f72ac61fc0d5403'
+    oldFile: !uuid '95d4d097ff020fbc06b8825601f1a93a04d5f7e4'
   /src/Generator:
-    newFile: !uuid '589c5f6e8a5ce1043148d67b63683e7146f9aa74'
-    oldFile: !uuid 'd21642d9f945177cf34e710bdce3c190790c1cba'
+    newFile: !uuid '896471ce6acb5ff6a4004e8f7134adde7cd36672'
+    oldFile: !uuid '589c5f6e8a5ce1043148d67b63683e7146f9aa74'
   /src/Generator/Hyperf.php:
-    newFile: !uuid '7f5e4ce28e1a2c531a530c086edea78c7822f1d0'
-    oldFile: null
+    newFile: !uuid 'b7ddcd317cf95dc5add527873994b15d82b4fd39'
+    oldFile: !uuid '7f5e4ce28e1a2c531a530c086edea78c7822f1d0'
   /src/Template:
-    newFile: !uuid 'fb6fae6d76d1e85c977e696a7d1fabea326d8b4a'
-    oldFile: !uuid 'ec355700c9746c00efdf166e94e5b60f929eebfd'
+    newFile: !uuid '9787122166a4a98a573325420f2bd7231a697f9c'
+    oldFile: !uuid 'fb6fae6d76d1e85c977e696a7d1fabea326d8b4a'
   /src/Template/Hyperf:
-    newFile: !uuid '22dfad01eeabc5ff6d9bb8b8347b9cfe0e90b24e'
-    oldFile: null
+    newFile: !uuid '0969dfaeab5437473b770ef85e11733634a79a5f'
+    oldFile: !uuid '22dfad01eeabc5ff6d9bb8b8347b9cfe0e90b24e'
   /src/Template/Hyperf/Controller.template:
-    newFile: !uuid '441baec5f2de8db9eaa9cc9dc91eb5563aa6f8e6'
-    oldFile: null
+    newFile: !uuid '927e5911ceaf971ac4bb2ed938d0a85758a06c8d'
+    oldFile: !uuid '441baec5f2de8db9eaa9cc9dc91eb5563aa6f8e6'
   /src/Template/Hyperf/Model.template:
-    newFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
-    oldFile: null
+    newFile: !uuid 'ea69c6d47634c2a92d3e204b399a330302a8d9e5'
+    oldFile: !uuid '8391fde4b1784535cc7851209845d71887b26df0'
   /src/Template/Hyperf/Router.template:
-    newFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
-    oldFile: null
-  /src/Template/Hyperf/Service.template:
-    newFile: !uuid '672f5df2a8cb4440899a55c3c1f5f29e91e73a11'
-    oldFile: null
+    newFile: !uuid '3c79eff9cdd9a7589c4f7a41f595cb0a74a255b0'
+    oldFile: !uuid '6b86c9a0d2dbdb9d5c204f0c5ccb612ea4a1ef10'
   /tests:
-    newFile: !uuid '3df08f16f28f8f36655f12c11f6af27720dbe819'
-    oldFile: !uuid '60c619cd16d20ca03a93a1edde5b7848608bbbc8'
+    newFile: !uuid 'a72568114736922a23048d8ce9924cf6e1ff3653'
+    oldFile: !uuid '3df08f16f28f8f36655f12c11f6af27720dbe819'
   /tests/test.php:
-    newFile: !uuid '61a7198057a4c8648bb8b582157e01334b399d98'
-    oldFile: !uuid '4a8c30bd22ed2c049a72222d9040894f083fa111'
-gitCommitId: !uuid '793a77f9bdfd6891170b6f8e3b811c010cbc5c32'
+    newFile: !uuid '225a1ea5b0c38d21d9925249b14d42c57ca4ab25'
+    oldFile: !uuid '61a7198057a4c8648bb8b582157e01334b399d98'
+gitCommitId: !uuid '733b5acd290eefd0a29fce0fb9e82caf711d1aad'
 renames: {
   }
-revisionId: 60
+revisionId: 61
