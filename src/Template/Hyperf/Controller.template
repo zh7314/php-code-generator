@@ -1,7 +1,7 @@
 
-namespace App\Http\Controller\Admin;
+namespace App\Controller\Admin;
 
-use App\Services\Admin\{upTableName}Service;
+use App\Service\Admin\{upTableName}Service;
 use Throwable;
 use App\Utils\ResponseTrait;
 use Hyperf\DbConnection\Db;

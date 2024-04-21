@@ -16,6 +16,8 @@ Currently only support laravel, webman, goravel, drogon and so on will be suppor
 - [x] PHP-webman camel case
 - [x] Golang-goravel snake case
 - [x] Golang-goravel camel case
+- [x] PHP-hyperf snake case
+- [x] PHP-hyperf camel case
 - [ ] CPP-drogon snake case
 - [ ] CPP-drogon camel case
 

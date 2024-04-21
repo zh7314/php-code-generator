@@ -8,9 +8,9 @@ class {upTableName} extends Model {
 
     protected array $fillable = [];
 
-    protected ?string $primaryKey = 'id';
+    protected string $primaryKey = 'id';
 
     public bool $timestamps = false;
 
-    protected array $casts = ${casts};
+    protected array $casts = ['id' => 'integer',{casts}];
 }

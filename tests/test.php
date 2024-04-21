@@ -27,8 +27,8 @@ $param = [
    'port' => '3306',
    'dbname' => 'web',
    'charset' => 'utf8',
-   'user' => 'root',
-   'pwd' => 'root'
+   'user' => 'zx',
+   'pwd' => 'zx'
 ];
 
 MysqlOperation::setConnection($param);
@@ -71,11 +71,11 @@ MysqlOperation::setConnection($param);
  * $camel true => case camel,true => case snake
  */
 
- Hyperf::genAllTable();
- Hyperf::genAllRouter();
+// Hyperf::genAllTable();
+// Hyperf::genAllRouter();
 
-// Hyperf::genTable("table_name");
-// Hyperf::genRouter("table_name");
+// Hyperf::genTable("admin");
+// Hyperf::genRouter("admin");
 
 /*
  * drogon 生成器,配合使用项目: https://github.com/zh7314/zx-drogon-website   https://gitee.com/open-php/zx-drogon-website

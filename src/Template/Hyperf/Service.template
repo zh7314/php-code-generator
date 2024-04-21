@@ -1,6 +1,6 @@
-namespace App\Services\Admin;
+namespace App\Service\Admin;
 
-use App\Models\{upTableName};
+use App\Model\{upTableName};
 use Exception;
 use App\Utils\GlobalCode;
 use App\Utils\GlobalMsg;

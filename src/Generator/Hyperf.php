@@ -192,6 +192,7 @@ EOF;
         $content = File::getFileContent(new self(), 'Model.template', self::getClassName());
 
         $casts = self::genModelParam($tableName, $column, $camel);
+//        $casts = null;
 
         $search = ['{upTableName}', '{tableName}', '{casts}'];
         $replace = [$upTableName, $tableName, $casts];
@@ -211,17 +212,23 @@ EOF;
 
         $return = '';
         $array = MysqlOperation::transforColumnMysqlToPHP($column);
+
+//        p($column);
+//        pp($array);
         foreach ($array as $k => $v) {
             if (in_array($v['COLUMN_NAME'], self::$notDeal)) {
                 continue;
             }
-            //蛇形转驼峰
-            $camel && $v['COLUMN_NAME'] = Hump::camelize($v['COLUMN_NAME']);
+            //转换类型
+            if ($v['DATA_TYPE'] == 'tinyint' || $v['DATA_TYPE'] == 'int' || $v['DATA_TYPE'] == 'bigint') {
+                //蛇形转驼峰
+                $camel && $v['COLUMN_NAME'] = Hump::camelize($v['COLUMN_NAME']);
 
-            $str = <<<EOF
-            isset(\$where['{$v['COLUMN_NAME']}']) && \${$lcTableName}->{$v['COLUMN_NAME']} = \$where['{$v['COLUMN_NAME']}'];
+                $str = <<<EOF
+'{$v['COLUMN_NAME']}' => 'integer',
 EOF;
-            $return = $return . $str . PHP_EOL;
+                $return = $return . $str;
+            }
         }
         return $return;
     }
