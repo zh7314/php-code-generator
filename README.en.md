@@ -123,7 +123,7 @@ MysqlOperation::setConnection($param);
 
 
 /*
- * laravel生成器,参考项目: https://github.com/zh7314/zx-laravel-website   https://gitee.com/open-php/zx-laravel-website
+ * laravel生成器,参考项目: https://github.com/zh7314/zx-laravel-cms   https://gitee.com/open-php/zx-laravel-cms
  * $camel true => case camel,true => case snake
  */
 
@@ -134,7 +134,7 @@ Laravel::genTable("table_name");
 Laravel::genRouter("table_name");
 
 /*
- * webman 生成器,配合使用项目: https://github.com/zh7314/zx-webman-website   https://gitee.com/open-php/zx-webman-website
+ * webman 生成器,配合使用项目: https://github.com/zh7314/zx-webman-cms   https://gitee.com/open-php/zx-webman-cms
  * $camel true => case camel,true => case snake
  */
 
@@ -145,7 +145,7 @@ Webman::genTable("table_name");
 Webman::genRouter("table_name");
 
 /*
- * goravel 生成器,配合使用项目: https://github.com/zh7314/zx-goravel-website   https://gitee.com/open-php/zx-goravel-website
+ * goravel 生成器,配合使用项目: https://github.com/zh7314/zx-goravel-cms   https://gitee.com/open-php/zx-goravel-cms
  * $camel true => case camel,true => case snake
  */
 
@@ -156,7 +156,7 @@ Goravel::genTable("table_name");
 Goravel::genRouter("table_name");
 
 /*
- * drogon 生成器,配合使用项目: https://github.com/zh7314/zx-drogon-website   https://gitee.com/open-php/zx-drogon-website
+ * drogon 生成器,配合使用项目: https://github.com/zh7314/zx-drogon-cms   https://gitee.com/open-php/zx-drogon-cms
  * $camel true => case camel,true => case snake
  */
 
