@@ -41,7 +41,7 @@ class Goravel extends Generator
     protected static $allRequestPath = '';
 
     //不需要处理的字段
-    protected static $notDeal = ['id', 'create_at', 'update_at', 'is_delete', 'delete_at', 'create_time', 'update_time'];
+    protected static $notDeal = ['id', 'create_at', 'update_at', 'is_delete', 'delete_at', 'create_time', 'update_time', 'deleted_at'];
 
     public static function getClassName()
     {
@@ -293,7 +293,7 @@ EOF;
         $replace = [$upTableName, $tableName, $camelizeTableName];
         $content = str_replace($search, $replace, $content);
 
-//        $content = self::$fileHeaer . PHP_EOL . $content;
+        //        $content = self::$fileHeaer . PHP_EOL . $content;
 
         File::writeToFile('router' . self::$fileSuffix, './', $content . PHP_EOL, 'a+', true);
     }
@@ -344,16 +344,16 @@ EOF;
                 $v['COLUMN_NAME'] = Hump::camelize($v['COLUMN_NAME']);
             }
 
-//            $str = '';
-//            if ($v['DATA_TYPE'] == 'string') {
-//                $str = <<<EOF
-//    {$upColumnName}            {$v['DATA_TYPE']}           `form:"{$v['COLUMN_NAME']}" json:"{$v['COLUMN_NAME']}"`           // comment {$v['COLUMN_COMMENT']}
-//EOF;
-//            } else {
+            //            $str = '';
+            //            if ($v['DATA_TYPE'] == 'string') {
+            //                $str = <<<EOF
+            //    {$upColumnName}            {$v['DATA_TYPE']}           `form:"{$v['COLUMN_NAME']}" json:"{$v['COLUMN_NAME']}"`           // comment {$v['COLUMN_COMMENT']}
+            //EOF;
+            //            } else {
             $str = <<<EOF
     {$upColumnName}            {$v['DATA_TYPE']}           `form:"{$v['COLUMN_NAME']}" json:"{$v['COLUMN_NAME']}"`           // comment {$v['COLUMN_COMMENT']}
 EOF;
-//            }
+            //            }
 
             $return = $return . $str . PHP_EOL;
         }
