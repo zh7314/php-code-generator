@@ -7,7 +7,6 @@ include_once './../src/Tool/Mysql.php';
 include_once './../src/Tool/MysqlOperation.php';
 include_once './../src/Generator.php';
 include_once './../src/Generator/Laravel.php';
-include_once './../src/Generator/LaravelSoftDelZx.php';
 include_once './../src/Generator/Webman.php';
 include_once './../src/Generator/Goravel.php';
 include_once './../src/Generator/Drogon.php';
@@ -15,7 +14,6 @@ include_once './../src/Generator/Hyperf.php';
 
 use ZX\Tool\MysqlOperation;
 use ZX\Generator\Laravel;
-use ZX\Generator\LaravelSoftDelZx;
 use ZX\Generator\Webman;
 use ZX\Generator\Goravel;
 use ZX\Generator\Drogon;
@@ -25,27 +23,27 @@ $param = [
    'type' => 'mysql',
    'host' => '127.0.0.1',
    'port' => '3306',
-   'dbname' => 'web',
+   'dbname' => 'test',
    'charset' => 'utf8',
-   'user' => 'zx',
-   'pwd' => 'zx'
+   'user' => 'root',
+   'pwd' => 'root'
 ];
 
 MysqlOperation::setConnection($param);
 
 /*
- * laravel生成器,参考项目: https://github.com/zh7314/zx-laravel-website   https://gitee.com/open-php/zx-laravel-website
+ * laravel生成器,参考项目: https://github.com/zh7314/zx-laravel-cms   https://gitee.com/open-php/zx-laravel-cms
  * $camel true => case camel,true => case snake
  */
 
-// Laravel::genAllTable();
-// Laravel::genAllRouter();
+Laravel::genAllTable();
+Laravel::genAllRouter();
 
 // Laravel::genTable("table_name");
 // Laravel::genRouter("table_name");
 
 /*
- * webman 生成器,配合使用项目: https://github.com/zh7314/zx-webman-website   https://gitee.com/open-php/zx-webman-website
+ * webman 生成器,配合使用项目: https://github.com/zh7314/zx-webman-cms   https://gitee.com/open-php/zx-webman-cms
  * $camel true => case camel,true => case snake
  */
 
@@ -56,7 +54,7 @@ MysqlOperation::setConnection($param);
 // Webman::genRouter("table_name");
 
 /*
- * goravel 生成器,配合使用项目: https://github.com/zh7314/zx-goravel-website   https://gitee.com/open-php/zx-goravel-website
+ * goravel 生成器,配合使用项目: https://github.com/zh7314/zx-goravel-cms   https://gitee.com/open-php/zx-goravel-cms
  * $camel true => case camel,true => case snake
  */
 
@@ -67,7 +65,7 @@ MysqlOperation::setConnection($param);
 // Goravel::genRouter("table_name");
 
 /*
- * hyperf生成器,参考项目: https://github.com/zh7314/zx-hyperf-website   https://gitee.com/open-php/zx-hyperf-website
+ * hyperf生成器,参考项目: https://github.com/zh7314/zx-hyperf-cms   https://gitee.com/open-php/zx-hyperf-cms
  * $camel true => case camel,true => case snake
  */
 
@@ -78,7 +76,7 @@ MysqlOperation::setConnection($param);
 // Hyperf::genRouter("admin");
 
 /*
- * drogon 生成器,配合使用项目: https://github.com/zh7314/zx-drogon-website   https://gitee.com/open-php/zx-drogon-website
+ * drogon 生成器,配合使用项目: https://github.com/zh7314/zx-drogon-cms   https://gitee.com/open-php/zx-drogon-cms
  * $camel true => case camel,true => case snake
  */
 
