@@ -41,7 +41,7 @@ class Drogon extends Generator
     protected static $allRequestPath = '';
 
     //不需要处理的字段
-    protected static $notDeal = ['id', 'create_at', 'update_at', 'is_delete', 'delete_at', 'create_time', 'update_time'];
+    protected static $notDeal = ['id', 'create_at', 'update_at', 'is_delete', 'delete_at', 'create_time', 'update_time', 'deleted_at'];
 
     public static function getClassName()
     {
@@ -138,14 +138,14 @@ class Drogon extends Generator
 
             $upColumnName = ucfirst(Hump::camelize($v['COLUMN_NAME']));
 
-            $str ='';
+            $str = '';
             if ($v['DATA_TYPE'] == 'time.Time') {
                 $str = <<<EOF
 if !request.{$upColumnName}.IsZero() {
 	orm = orm.Where("{$v['COLUMN_NAME']}", request.{$upColumnName})
 }
 EOF;
-            }else{
+            } else {
                 $str = <<<EOF
 if !gconv.IsEmpty(request.{$upColumnName}) {
 	orm = orm.Where("{$v['COLUMN_NAME']}", request.{$upColumnName})

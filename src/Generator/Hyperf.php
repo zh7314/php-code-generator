@@ -34,7 +34,7 @@ class Hyperf extends Generator
     //模型目录名称
     protected static $allModelPath = '';
     //不需要处理的字段
-    protected static $notDeal = ['id', 'create_at', 'update_at', 'is_delete', 'delete_at', 'create_time', 'update_time'];
+    protected static $notDeal = ['id', 'create_at', 'update_at', 'is_delete', 'delete_at', 'create_time', 'update_time', 'deleted_at'];
 
     public static function getClassName()
     {
