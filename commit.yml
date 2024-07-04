@@ -2,28 +2,13 @@
 branches: {
   }
 fileChange:
-  /src:
-    newFile: !uuid 'bc1c2e93b0c6ae7d7a9e8015374de92c7f9e4f94'
-    oldFile: !uuid '424fcb7a502414748e4c429ce1b25c4cf2bb3493'
-  /src/Generator:
-    newFile: !uuid '7384944d405a0f7b84a2e8084a4edeabd8e328ef'
-    oldFile: !uuid '90ece5eb097c2c8bb5c4804319479b83c40b5452'
-  /src/Generator/Drogon.php:
-    newFile: !uuid '6feb43563c8cb1ac73f49c47b272eb62c05beabb'
-    oldFile: !uuid '80c051a7cf5f69669f107b6ff4c8990be3dfd7a5'
-  /src/Generator/Hyperf.php:
-    newFile: !uuid '3c73f84df0a6f1aea158b0216431aa78da890ca2'
-    oldFile: !uuid 'f905444558300365035726ef0ef7803628aa54e8'
-  /src/Generator/Laravel.php:
-    newFile: !uuid '104d8efd0d844292ad5a61af8a89c9291b1762aa'
-    oldFile: !uuid '3e9f584c6adcce175b68a467770e3b96dab1bd3d'
-  /src/Generator/LaravelSoftDelZx.php:
-    newFile: null
-    oldFile: !uuid '71ee92b04fb3923c0b8cf8503b92407aac845075'
-  /src/Generator/Webman.php:
-    newFile: !uuid 'c0f38b93b69c85aa20f972b40b6e2807a4cb5463'
-    oldFile: !uuid 'e996b8328a1ed67dfd4860e6fdf790db33308933'
-gitCommitId: !uuid 'c5a2a0d76af6a3745ad8b561f522cc89cc188b1c'
+  /tests:
+    newFile: !uuid 'e3b5948b84ff8b72913a53a96f5e610dce6a0779'
+    oldFile: !uuid '0f21dfd349c3b5781bc9ded7a7d7b545dee1eb50'
+  /tests/test.php:
+    newFile: !uuid '314f5aa519cca98ccb68cbcd3b8ebd213a4fe2e3'
+    oldFile: !uuid 'a73cd762f50f892fc84a5caff3f214107ffbff5f'
+gitCommitId: !uuid 'c5a3f4ab38eaefc0823b11da324d01738dcd8ca6'
 renames: {
   }
-revisionId: 67
+revisionId: 68
