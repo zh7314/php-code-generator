@@ -18,8 +18,16 @@ php `^7.2|^8.0`
 - [x] Golang-goravel 驼峰命名
 - [x] PHP-hyperf 蛇形命名
 - [x] PHP-hyperf 驼峰命名
-- [ ] CPP-drogon 蛇形命名
-- [ ] CPP-drogon 驼峰命名
+- [ ] Python-django 蛇形命名
+- [ ] Python-django 蛇形命名
+- [ ] Python-fastapi 蛇形命名
+- [ ] Python-fastapi 蛇形命名
+- [ ] Golang-goframe 蛇形命名
+- [ ] Golang-goframe 蛇形命名
+
+### 放弃drogon cms的开发计划放弃，因为cpp写业务逻辑太麻烦了，后续有时间在写吧
+- [ ] CPP-drogon 蛇形命名（目前放弃支持）
+- [ ] CPP-drogon 驼峰命名（目前放弃支持）
 
 ### 支持 composer
 ```
